@@ -7,11 +7,9 @@
 
 /* Brand Button Base Styles
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Only include brand-specific button styling here */
+/* Only include brand-specific button styling here.
+   The color/background/border plumbing lives in style.css. */
 .button,button {
-  color:var(--button-text,#000000);
-  background-color:var(--button-background,transparent);
-  border:var(--button-border,none);
   transition:filter 0.2s ease,transform 0.2s ease;
 }
 
@@ -212,6 +210,13 @@
   --button-text:#000000;
   --button-background:#FFFFFF;
   --button-border:1px solid #000000;
+}
+
+/* Knocket */
+.button-knocket {
+  --button-text:#DFF362;
+  --button-background:#0B1A0F;
+  --button-border:1px solid #FFFFFF;
 }
 
 /* Layers */
